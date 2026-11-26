@@ -1,6 +1,6 @@
 # Hi 👋, I'm Artemiy
 
-- 🔭 I'm currently working on **[SevenFive]((https://gitverse.ru/corequad/SevenFive))**
+- 🔭 I'm currently working on **[SevenFive](https://gitverse.ru/corequad/SevenFive)**
 
 - 🌱 I'm currently learning **Flutter, C++**
 
